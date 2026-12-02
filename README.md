@@ -1,17 +1,33 @@
-# stepcoins_game
+# Stepcoins – Location-Based Walking, Fitness Tracking, Multiplayer challenging Game
 
-A new Flutter project.
+Stepcoins is an interactive Android mobile game developed using **Flutter, Dart, Firebase, and OpenStreetMap**. The application combines physical activity with location-based exploration, XP rewards, avatar customization, and real-time multiplayer challenges.
 
-## Getting Started
+## Main Features
 
-This project is a starting point for a Flutter application.
+- Real-time step counting, distance estimation, and calorie tracking
+- Fitness History and Progression charts
+- Interactive GPS map powered by OpenStreetMap
+- Virtual coin collection and XP rewards
+- 20 unlockable avatar tiers
+- Nearby-player discovery and multiplayer challenges
+- Three mini-games: Pattern Grid, Card Match, and Shell Game
+- Real-time text and voice messaging
+- Message notifications, unread counters, and player blocking
+- Avatar Selfie Studio and profile customization
+- Background music and interactive sound effects
 
-A few resources to get you started if this is your first Flutter project:
+## Technologies Used
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+Flutter, Dart, Firebase Authentication, Cloud Firestore, Flutter Map, OpenStreetMap, Geolocator, Pedometer, Android SDK, and Visual Studio Code.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Project Information
+
+**Project Type:** Computer Science Senior Project
+
+**Platform:** Android
+
+**Status:** Academic prototype under development and testing.
+
+## Project Objective
+
+Stepcoins aims to encourage physical activity by transforming daily walking into an interactive gaming experience where users can explore their surroundings, earn rewards, unlock avatars, and compete with nearby players.
