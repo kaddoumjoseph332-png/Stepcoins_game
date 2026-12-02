@@ -31,3 +31,56 @@ Flutter, Dart, Firebase Authentication, Cloud Firestore, Flutter Map, OpenStreet
 ## Project Objective
 
 Stepcoins aims to encourage physical activity by transforming daily walking into an interactive gaming experience where users can explore their surroundings, earn rewards, unlock avatars, and compete with nearby players.
+
+
+## Markdown
+
+## Application Screenshots
+
+### Home
+![Fitness](screenshots/fitness1.jpeg)
+
+### Fitness
+![Fitness](screenshots/fitness2.jpeg)
+
+### History
+![History](screenshots/history.jpeg)
+
+### Progression
+![progression](screenshots/progression.jpeg)
+
+### Progression
+![progression](screenshots/progression2.jpeg)
+
+### Playmode
+![playmode](screenshots/playmode.jpeg)
+
+### Nearby players
+![nearby](screenshots/nearby_player.jpeg)
+
+### select challenge
+![Selectgame](screenshots/selectgame.jpeg)
+
+### Request challenge
+![sendrequest](screenshots/sendchallenge.jpeg)
+
+### Messaging
+![message](screenshots/messages.jpeg)
+
+### chats
+![chats](screenshots/chats.jpeg)
+
+### shop
+![avatars](screenshots/avatarsShop.jpeg)
+
+### Tap on player
+![avatarTap](screenshots/avatarTap.jpeg)
+
+### XP balance
+![balance](screenshots/xpbalance.jpeg)
+
+### Settings selfie with avatar, profile picture...
+![settings](screenshots/settings.jpeg)
+
+### Settings
+![settings](screenshots/settings2.jpeg)
